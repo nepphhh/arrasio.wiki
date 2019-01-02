@@ -12,5 +12,3 @@ No articles exist currently.
 
 
 
-
-_Front page created by AC5230, January 1st, 2019_
