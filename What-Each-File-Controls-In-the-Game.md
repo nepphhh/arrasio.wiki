@@ -1,4 +1,4 @@
-# LICENSE
+
 # README.md
 # arrasio/app.json
 # arrasio/app/info.txt
@@ -32,19 +32,3 @@
 # arrasio/src/client/api/hi.html
 # arrasio/src/client/changelog.html
 # arrasio/src/client/css/main.css
-# arrasio/src/client/favicons/android-icon-144x144.png
-# arrasio/src/client/favicons/android-icon-192x192.png
-# arrasio/src/client/favicons/android-icon-36x36.png
-# arrasio/src/client/favicons/android-icon-48x48.png
-# arrasio/src/client/favicons/android-icon-72x72.png
-# arrasio/src/client/favicons/android-icon-96x96.png
-# arrasio/src/client/favicons/apple-icon-114x114.png
-# arrasio/src/client/favicons/apple-icon-120x120.png
-# arrasio/src/client/favicons/apple-icon-144x144.png
-# arrasio/src/client/favicons/apple-icon-152x152.png
-# arrasio/src/client/favicons/apple-icon-180x180.png
-# arrasio/src/client/favicons/apple-icon-57x57.png
-# arrasio/src/client/favicons/apple-icon-60x60.png
-# arrasio/src/client/favicons/apple-icon-72x72.png
-# arrasio/src/client/favicons/apple-icon-76x76.png
-# arrasio/src/client/favicons/apple-icon-precomposed.png
