@@ -1,1 +1,1 @@
-_Front page created by AC, arras originally created by Neph - All rights reserved_
+_Front page created by AC, arras originally created by Neph_
