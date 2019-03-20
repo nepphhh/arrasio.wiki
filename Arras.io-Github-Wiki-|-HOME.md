@@ -1,3 +1,5 @@
+This is an open, free-form wiki. Please feel free to contribute your knowledge!
+
 # The Arrasio Github Wiki
 A public wiki designed to give information on servers, features, and etc.
 
