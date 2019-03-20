@@ -1,5 +1,13 @@
 This is an open, free-form wiki. Please feel free to contribute your knowledge!
 
+Here are some guidelines from Wikipedia I'd like to show here.
+
+- **Be bold.** 
+- When you believe an article needs improvement, please feel free to make those changes. This is a wiki, so anyone can edit almost any article by simply following the edit this page link at the top.
+
+-- Ampdot (CrazyPython)
+
+
 # The Arrasio Github Wiki
 A public wiki designed to give information on servers, features, and etc.
 
@@ -10,7 +18,6 @@ A public wiki designed to give information on servers, features, and etc.
 [Making a tank](https://github.com/nepphhh/arrasio/wiki/Making-a-Tank)
 ## Featured Articles
 No articles exist currently.
-
 
 
 
