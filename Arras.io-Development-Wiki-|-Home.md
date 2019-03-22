@@ -1,4 +1,4 @@
-Welcome to the arrasio wiki! You can check out the things and such, or, if you look at the sidebar, the other home page with some viable information. Good luck out there.
+Welcome to the arras.io wiki! You can check out the things and such, or, if you look at the sidebar, the other home page with some viable information. Good luck out there.
 
 This is an open, free-form wiki. Please feel free to contribute your knowledge!
 
@@ -10,7 +10,7 @@ Here are some guidelines from Wikipedia I'd like to show here.
 -- Ampdot (CrazyPython)
 
 
-# The Arrasio Github Wiki
+# The Arras.io Github Wiki
 A public wiki designed to give information on servers, features, and etc.
 
 
